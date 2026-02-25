@@ -114,9 +114,9 @@ docker cp discuz-nginx:/etc/nginx/conf.d/default.conf default.conf
 ```
 docker rm -f discuz-nginx
 docker run --name discuz-nginx --network discuz-network -p 80:80 \
-> -v /home/program/discuz-docker/www/:/usr/share/nginx/html \
-> -v /home/program/discuz-docker/nginx/config/default.conf:/etc/nginx/conf.d/default.conf \
-> -d nginx
+-v /home/program/discuz-docker/www/:/usr/share/nginx/html \
+-v /home/program/discuz-docker/nginx/config/default.conf:/etc/nginx/conf.d/default.conf \
+-d nginx
 ```
 *注意*
 如果配置文件有修改，需要重启容器生效：
